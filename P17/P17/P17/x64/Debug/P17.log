@@ -1,0 +1,4 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(524,5): warning MSB8004: Output 目錄結尾不是結尾斜線。這個建置執行個體將會加入此斜線，因為這樣才能正確評估 Output 目錄。
+  main.c
+D:\c-code7\P17\source\main.c(22,17): warning C4267: '=': 將 'size_t' 轉換為 'int'，資料可能遺失
+  P17.vcxproj -> D:\c-code7\P17\temp\debug\P17.exe
